@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11110f">
+  <title>Agenda da equipe — Corte Certo</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/admin.js" defer></script>
+</head>
+<body class="admin-page">
+  <header class="site-header">
+    <a class="brand" href="/"><span class="brand-mark">CC</span><span>CORTE <b>CERTO</b><small>ÁREA DA EQUIPE</small></span></a>
+    <a class="text-link" href="/">← Voltar ao site</a>
+  </header>
+  <main class="admin-main">
+    <section class="login-panel" id="login-panel">
+      <p class="eyebrow"><span></span> ACESSO RESTRITO</p>
+      <h1>Sua agenda,<br><em>em ordem.</em></h1>
+      <p>Entre para acompanhar e organizar os horários da barbearia.</p>
+      <form id="login-form">
+        <label for="password">Senha da equipe</label>
+        <input id="password" type="password" autocomplete="current-password" required>
+        <button class="button button-gold submit-button" type="submit">Entrar na agenda <span>↗</span></button>
+        <p class="form-message" id="login-message" role="status"></p>
+      </form>
+    </section>
+    <section class="dashboard hidden" id="dashboard">
+      <div class="dashboard-heading">
+        <div><p class="eyebrow"><span></span> PAINEL DA BARBEARIA</p><h1>Agenda da <em>equipe.</em></h1></div>
+        <button class="button button-outline" id="logout-button">Sair</button>
+      </div>
+      <div class="agenda-toolbar">
+        <div><label for="agenda-date">Ver agendamentos</label><input type="date" id="agenda-date"></div>
+        <button class="button button-gold" id="today-button">Hoje</button>
+      </div>
+      <div class="agenda-summary" id="agenda-summary"></div>
+      <div class="appointment-list" id="appointment-list" aria-live="polite"></div>
+    </section>
+  </main>
+</body>
+</html>
